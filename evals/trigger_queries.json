@@ -1,0 +1,46 @@
+{
+  "skill": "zettelkasten-review",
+  "status": "designed_not_model_tested",
+  "queries": [
+    {
+      "query": "AI 写的草稿卡堆了一千多张，该从哪几张开始审？",
+      "should_trigger": true
+    },
+    {
+      "query": "帮我对照来源审这几张草稿卡",
+      "should_trigger": true
+    },
+    {
+      "query": "核对一下被引用最多的 20 张卡，只把要我判断的给我",
+      "should_trigger": true
+    },
+    {
+      "query": "你可以帮我审卡吗",
+      "should_trigger": true
+    },
+    {
+      "query": "这张草稿卡忠于原文吗？",
+      "should_trigger": true
+    },
+    {
+      "query": "把这段摘录写成一张永久笔记",
+      "should_trigger": false
+    },
+    {
+      "query": "给笔记库做一次体检，看看有没有断链",
+      "should_trigger": false
+    },
+    {
+      "query": "帮我审一下这篇论文",
+      "should_trigger": false
+    },
+    {
+      "query": "检查学生的开题报告",
+      "should_trigger": false
+    },
+    {
+      "query": "给这张卡找几张能连的旧卡",
+      "should_trigger": false
+    }
+  ]
+}

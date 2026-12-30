@@ -1,0 +1,6 @@
+interface:
+  display_name: "审卡"
+  short_description: "对照来源核对草稿卡，只把需要你判断的交给你"
+  default_prompt: "使用 $zettelkasten-review 核对被引用最多的 20 张草稿卡，只把需要我判断的列成清单。"
+policy:
+  allow_implicit_invocation: true
